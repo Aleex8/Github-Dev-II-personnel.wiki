@@ -28,3 +28,5 @@ L'outils consiste en 2 parties :
    ports ouverts sur le serveur, le temps de chargement de la page d'accueil 
    d'un site.
 
+
+**Fonctionnalités découlant du besoin : **
