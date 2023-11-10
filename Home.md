@@ -47,9 +47,9 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 # Gestion du projet
 
-La mise en oeuvre de ce projet se fera selon la méthodologie de SCRUM de l'approche Agile. Le début du projet servira à la création d'une version minimale viable (MVP) du projet. Cette version servira à montrer le fonctionnement du tableau d'affichage ainsi que l'interface en ligne de commande.
-
 ### Modèle de développement
+
+La mise en oeuvre de ce projet se fera selon la méthodologie de SCRUM de l'approche Agile. Le début du projet servira à la création d'une version minimale viable (MVP) du projet. Cette version servira à montrer le fonctionnement du tableau d'affichage ainsi que l'interface en ligne de commande.
 
 
 ### Plan du projet
