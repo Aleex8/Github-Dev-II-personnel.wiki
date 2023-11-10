@@ -54,5 +54,29 @@ La mise en oeuvre de ce projet se fera selon la méthodologie de SCRUM de l'appr
 
 ### Plan du projet
 
+Le projet durera 2 mois durant lesquelles, le développement sera structuré en 3 étapes principales : 
+
+> **Étape 1 (Semaine 1) : Analyse des besoins de la cliente et conception du MVP**
+>   Durant cette étape, des échanges se feront entre les réalisateurs du projet et 
+>   la cliente afin de bien comprendre les besoins de la cliente pour réaliser 
+>   l'outils selon sa convenance. Le MVP sera aussi réaliser afin de montrer un 
+>   aperçu de son futur outils.
+
+>  **Étape 2 (Semaines 2-6) : Développement de l'outils et tests de l'outils
+>   Dans cette étape, l'outils commencera à être développer. Les fonctionnalités 
+>   expliquées un peu avant seront développées et améliorées si besoin. Ensuite, 
+>   elles seront testées afin de vérifier le bon fonctionnement de l'outils. Ces 
+>   tests guarantiront la qualité du code et serviront à vérifier si le code 
+>   contient des soucis afin de les résoudre rapidement.
+
+> **Étape 3 (Semaines 7-8) : Déploiement et tests finales de l'outils**
+>   Durant cette étape, l'outils sera déployé afin de tester les fonctionnalités et 
+>   la stabilité de l'outils. En cas de problèmes de l'outils, le code sera revu  
+>   afin de résoudre ces éventuels problèmes. Enfin, un rendez-vous sera organisé 
+>   la cliente afin de vérifié si l'outils et ses fonctionnalités lui satisfont.
+
+Un rapport détaillé des activités réalisés sera rendu chaque semaine à la cliente afin de lui informer l'évolution du projet. Cela guarantira une évolution optimale du projet et une bonne communication client-réalisateur du projet en cas de changement de fonctionnalités si la cliente en a l'envie.
 
 ### MVP
+
+La première itération de ce projet consistera en un un tableau d'affichage, où chaque ligne contient le nom du site ainsi que son état de fonctionnement qui sera montré à l'aide d'un indicateur textuel. Cet indicateur montrera un site fonctionnel en écrivant "fonctionnel" ou un site non fonctionnel en écrivant cette fois-ci "non fonctionnel". L'utilisateur pourra investiguer un site en particulier, à l'aide d'une interface en ligne de commande. Une fois le site appelé sur l'interface en ligne de commande (en écrivant le nom du site présumé), le nom et l'état du site seront affiché sur une ligne.
