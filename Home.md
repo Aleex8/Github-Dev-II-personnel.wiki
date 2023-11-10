@@ -33,6 +33,25 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 # Exigences non fonctionnelles
 
+- L'outils doit être capable de configurer tous types de sites. Cette grand compatibilité permettra à l'utilisateur de gérer plus de sites.
+
+- L'outils doit monitorer chacun des sites et sait quelles sont les données qu'il doit conserver dans l'historique de performance et de disponibilités.
+
+
 # Contraintes
 
+- L'outils doit impérativement être programmé en python afin de laisser le bon fonctionnement et la maintenance du produit à Madame Durand. Cela permettra à la client de maintenir et débugger l'outils après le développement de l'outils.
+
+- L'outils doit pouvoir être utiliser via une interface en ligne de commande. Cela permettra à la cliente de d'intéragir plus facilement dans l'outils.
+
+
 # Gestion du projet
+
+
+### Modèle de développement
+
+
+### Plan du projet
+
+
+### MVP
