@@ -27,7 +27,7 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 - **Ajout et suppression de sites** : L'utilisateur a la possibilité d'ajouter des sites au tableau d'affichage ainsi que d'en supprimer via l'interface en ligne de commandes. L'outils sera capable de visualiser les problème dans le site ajouté s'il y en a, et d'afficher son état, via un indicateur, directement une fois le site ajouté. Cette fonctionnalité est importante. Cette fonctionnalité est très importante, elle permet à l'utilisateur une supervision dynamique des sites permettant de une gestion plus rapide et plus dynamique des sites.
 
-- **
+- **Notifications** : L'utilisateur aura la possibilité de recevoir des notifications sur l'état ou les éventuels changements des sites. Si un des sites, inclus dans le tableau des sites, subis un éventuel changement ou problème, l'outils enverra une notification par e-mail à l'utilisateur. Cela permettra à l'utilisateur de gérer plus dynamiquement les sites dont il est resposable. Cette fonctionnalité est utilise mais n'a néanmoins pas une très grande importance dans le cadre de ce projet.
 
 # Exigences non fonctionnelles
 
