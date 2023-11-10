@@ -21,7 +21,11 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 # Fonctionnalités
 
-- **Dashboard** : L'utilisateur blablablablablabla
+- **Dashboard** : L'utilisateur doit être capable de voir tous les sites à l'aide d'un tableau ainsi que de voir l'état de chaque site à l'aide d'un indicateur. Cette fonctionnalité revêt une grande importance, permettant à la cliente d'avoir une vision globale de tous les sites, qui sont sous sa responsabilité, ainsi que leur état.
+
+- **Interface en ligne de commande** : L'utulisateur doit être capable d'investiguer sur un site en particulier à l'aide d'une interface en loigne de commande, cette interface lui permettra  de voir quels sont les ports ouverts sur le serveur, ou bien le temps de cahrgement de la page d'accueil d'un site. Cette fonctionnalité est d'une importance cruciale, donnant à l'utilisateur un accès facile et rapide aux données nécessaires au bon fonctionnement des sites.
+
+- **Ajout et suppression de sites** : 
 
 # Exigences non fonctionnelles
 
