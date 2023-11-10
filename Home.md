@@ -29,6 +29,8 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 - **Notifications** : L'utilisateur aura la possibilité de recevoir des notifications sur l'état ou les éventuels changements des sites. Si un des sites, inclus dans le tableau des sites, subis un éventuel changement ou problème, l'outils enverra une notification par e-mail à l'utilisateur. Cela permettra à l'utilisateur de gérer plus dynamiquement les sites dont il est resposable. Cette fonctionnalité est utilise mais n'a néanmoins pas une très grande importance dans le cadre de ce projet.
 
+- **Historique** : L'utilisateur a la possibilité de voir tous les sites finis et dont l'utilisateur a eu la responsabilité de la gestion de ces sites. un bouton "Historique" sera affiché à coté du tableau d'affichage des sites. L'utilisateur, en cliquant sur ce bouton, aura la possibilité d'afficher un tableau des sites finis et dont il a eu de responsabilité de les gérer. Il pourra aussi avoir accès aux données de ces sites via l'interface en ligne de commande. Cette fonctionnalité est utile mais n'a pas une grande importance dans le cadre de ce projet.
+
 # Exigences non fonctionnelles
 
 # Contraintes
