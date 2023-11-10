@@ -21,7 +21,7 @@ Géraldine Durand est la seule utilisatrice de cet outils. Elle détient des con
 
 # Fonctionnalités
 
-- **Dashboard** : L'utilisateur
+- **Dashboard** : L'utilisateur blablablablablabla
 
 # Exigences non fonctionnelles
 
