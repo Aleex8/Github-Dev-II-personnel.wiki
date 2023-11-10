@@ -3,6 +3,18 @@
 
 # Présentation du projet
 
-**Contexte**
+## Contexte
 
-**Objectif**
+## Objectif
+
+
+# Profil des utilisateurs
+
+
+# Fonctionnalités
+
+# Exigences non fonctionnelles
+
+# Contraintes
+
+# Gestion du projet
